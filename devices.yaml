@@ -1,0 +1,23 @@
+---
+# Leave blank "username/password" to use .env file
+# If you want to override global credentials set "username/password" on device
+#
+# Use this template for new devices
+#- host: ""
+#  device_type: ""
+#  ip: ""
+#  username:
+#  password:
+#
+
+- host: "ASAv1"
+  device_type: "cisco_asa"
+  ip: "192.168.178.201"
+  username: 
+  password: 
+
+- host: "ASAv2"
+  device_type: "cisco_asa"
+  ip: "192.168.178.202"
+  username: 
+  password: 
